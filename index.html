@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olympique Club de Khouribga | OCK Official Website</title>
+    <meta name="description" content="Official website of Olympique Club de Khouribga (OCK). Get the latest news, fixtures, results, and ticket information.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- GLOBAL HEADER & NAVIGATION -->
+    <header class="site-header" id="header">
+        <div class="header-container">
+            <div class="header-brand">
+                <a href="#" class="logo-text">
+                    <span class="logo-ock">OCK</span> <span class="logo-foot">FOOT</span>
+                </a>
+            </div>
+            
+            <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#news">News</a></li>
+                    <li><a href="#first-team">First Team</a></li>
+                    <li><a href="#matches">Matches</a></li>
+                    <li><a href="#tickets">Tickets</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#history">Club History</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#tickets" class="btn btn-primary buy-tickets-btn">Buy Tickets</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-slider" id="hero-slider">
+            <div class="slide slide-active" style="background-image: url('https://images.unsplash.com/photo-1518605368461-1ee712ce62ca?q=80&w=2670&auto=format&fit=crop');">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-tag">Matchday</span>
+                    <h1 class="slide-title">THE GREEN BRIGADE IS READY FOR COMBAT</h1>
+                    <p class="slide-excerpt">Join us this weekend as we take on the league leaders in a crucial title race clash at Complexe OCP.</p>
+                    <a href="#match-center" class="btn btn-primary btn-large">Read More</a>
+                </div>
+            </div>
+            <!-- More slides could be added here dynamically -->
+        </div>
+    </section>
+
+    <!-- MATCH CENTER -->
+    <section class="match-center" id="matches">
+        <div class="container">
+            <h2 class="section-heading text-center">MATCH CENTER</h2>
+            <div class="match-grid">
+                
+                <!-- Card 1: Next Match -->
+                <div class="match-card next-match">
+                    <div class="match-card-header">
+                        <span class="competition-name">Botola Pro 2</span>
+                        <span class="match-status">Next Match</span>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team">
+                            <div class="team-shield ock-shield">
+                                <span class="team-abbr">OCK</span>
+                            </div>
+                            <span class="team-name">Khouribga</span>
+                        </div>
+                        <div class="match-details">
+                            <div class="match-time">16:00</div>
+                            <div class="match-date">Sun, 10 Apr</div>
+                            <div class="match-venue">Complexe OCP</div>
+                        </div>
+                        <div class="team">
+                            <div class="team-shield opposing-shield" style="background-color: #d32f2f;">
+                                <span class="team-abbr">RBM</span>
+                            </div>
+                            <span class="team-name">Raja BM</span>
+                        </div>
+                    </div>
+                    <div class="countdown-timer" id="countdown">
+                        <div class="cd-item"><span class="cd-num" id="cd-days">04</span><span class="cd-label">Days</span></div>
+                        <div class="cd-item"><span class="cd-num" id="cd-hours">12</span><span class="cd-label">Hrs</span></div>
+                        <div class="cd-item"><span class="cd-num" id="cd-mins">45</span><span class="cd-label">Mins</span></div>
+                        <div class="cd-item"><span class="cd-num" id="cd-secs">30</span><span class="cd-label">Secs</span></div>
+                    </div>
+                    <div class="match-card-footer">
+                        <a href="#tickets" class="btn btn-primary btn-block">Get Tickets</a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Latest Result -->
+                <div class="match-card latest-result">
+                    <div class="match-card-header">
+                        <span class="competition-name">Botola Pro 2</span>
+                        <span class="match-status">Full Time</span>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team">
+                            <div class="team-shield opposing-shield" style="background-color: #1976d2;">
+                                <span class="team-abbr">JSM</span>
+                            </div>
+                            <span class="team-name">JSM</span>
+                        </div>
+                        <div class="match-detailsscore">
+                            <div class="match-score">0 - 2</div>
+                        </div>
+                        <div class="team">
+                            <div class="team-shield ock-shield">
+                                <span class="team-abbr">OCK</span>
+                            </div>
+                            <span class="team-name">Khouribga</span>
+                        </div>
+                    </div>
+                    <div class="goalscorers">
+                        <div class="home-scorers"></div>
+                        <div class="away-scorers">
+                            <span><i class="fa-solid fa-futbol"></i> El Hajhouj 32'</span>
+                            <span><i class="fa-solid fa-futbol"></i> Berrabeh 78'</span>
+                        </div>
+                    </div>
+                    <div class="match-card-footer">
+                        <a href="#report" class="btn btn-outline btn-block">Read Match Report</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main-content container layout-with-sidebar">
+        
+        <!-- LATEST NEWS GRID -->
+        <section class="news-section" id="news">
+            <div class="section-header">
+                <h2 class="section-heading">LATEST NEWS</h2>
+                <a href="#all-news" class="view-all-link">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbb1b379d2?q=80&w=2670&auto=format&fit=crop" alt="Training Session" class="news-img">
+                        <span class="news-tag">First Team</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="fa-regular fa-calendar"></i> 05 Apr 2026</span>
+                        </div>
+                        <h3 class="news-title"><a href="#">Intense Training Session Ahead of Weekend Clash</a></h3>
+                        <p class="news-excerpt">The squad was put through their paces today at the training complex as preparations ramp up.</p>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1508344928928-7165b67de128?q=80&w=2670&auto=format&fit=crop" alt="Academy Signings" class="news-img">
+                        <span class="news-tag">Academy</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="fa-regular fa-calendar"></i> 03 Apr 2026</span>
+                        </div>
+                        <h3 class="news-title"><a href="#">Five Academy Prospects Sign Professional Deals</a></h3>
+                        <p class="news-excerpt">OCK is proud to announce that five of our brightest youth talents have committed their futures to the club.</p>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=2693&auto=format&fit=crop" alt="Stadium Upgrade" class="news-img">
+                        <span class="news-tag">Club</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="fa-regular fa-calendar"></i> 01 Apr 2026</span>
+                        </div>
+                        <h3 class="news-title"><a href="#">Complexe OCP Set For Major Facility Upgrades</a></h3>
+                        <p class="news-excerpt">New hospitality suites and fan zones have been approved following the latest board meeting.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <!-- LEAGUE TABLE WIDGET -->
+            <div class="widget standings-widget">
+                <h3 class="widget-title">LEAGUE STANDINGS</h3>
+                <div class="table-responsive">
+                    <table class="standings-table">
+                        <thead>
+                            <tr>
+                                <th>Pos</th>
+                                <th>Club</th>
+                                <th title="Played">Pl</th>
+                                <th title="Goal Difference">GD</th>
+                                <th title="Points">Pts</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>RBM</td>
+                                <td>24</td>
+                                <td>+15</td>
+                                <td>48</td>
+                            </tr>
+                            <tr class="highlighted-team">
+                                <td>2</td>
+                                <td>OCK</td>
+                                <td>24</td>
+                                <td>+12</td>
+                                <td>45</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>USMO</td>
+                                <td>24</td>
+                                <td>+8</td>
+                                <td>42</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>KACM</td>
+                                <td>24</td>
+                                <td>+5</td>
+                                <td>40</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>JSS</td>
+                                <td>24</td>
+                                <td>+3</td>
+                                <td>38</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="widget-footer">
+                    <a href="#full-table" class="full-table-link">Full Table</a>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- SPONSORS CAROUSEL -->
+    <section class="sponsors-section">
+        <div class="container">
+            <h4 class="sponsors-heading">OFFICIAL PARTNERS</h4>
+            <div class="sponsors-marquee">
+                <div class="sponsors-track">
+                    <!-- Duplicate items for seamless scrolling -->
+                    <div class="sponsor-logo"><h2>OCP</h2></div>
+                    <div class="sponsor-logo"><h2>MDJS</h2></div>
+                    <div class="sponsor-logo"><h2>INWI</h2></div>
+                    <div class="sponsor-logo"><h2>CDG</h2></div>
+                    <div class="sponsor-logo"><h2>ROYAL AIR MAROC</h2></div>
+                    
+                    <div class="sponsor-logo"><h2>OCP</h2></div>
+                    <div class="sponsor-logo"><h2>MDJS</h2></div>
+                    <div class="sponsor-logo"><h2>INWI</h2></div>
+                    <div class="sponsor-logo"><h2>CDG</h2></div>
+                    <div class="sponsor-logo"><h2>ROYAL AIR MAROC</h2></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="container footer-grid">
+                
+                <!-- Col 1 -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-ock">OCK</span> <span class="logo-foot">FOOT</span>
+                    </div>
+                    <p class="footer-bio">
+                        Olympique Club de Khouribga, the pride of the Phosphate capital. Committed to excellence on and off the pitch since 1923.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2 -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#first-team">First Team</a></li>
+                        <li><a href="#fixtures">Fixtures & Results</a></li>
+                        <li><a href="#tickets">Ticketing</a></li>
+                        <li><a href="#shop">Online Shop</a></li>
+                        <li><a href="#academy">Youth Academy</a></li>
+                        <li><a href="#club">About The Club</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3 -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><i class="fa-solid fa-location-dot"></i> Complexe OCP, Khouribga, Morocco</li>
+                        <li><i class="fa-solid fa-phone"></i> +212 523 456 789</li>
+                        <li><i class="fa-solid fa-envelope"></i> contact@ockfoot.ma</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4 -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="newsletter-desc">Subscribe to get the latest OCK news directly to your inbox.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p class="copyright">&copy; 2026 Olympique Club de Khouribga. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
